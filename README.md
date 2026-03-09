@@ -1,5 +1,7 @@
 # AssemblyAI Universal Transcriber
 
+**🔴 Live Demo:** [Try the application on Hugging Face Spaces here!](https://huggingface.co/spaces/Harshalbalar/Universal-Transcriber)
+
 A dynamic Gradio web application that transcribes both audio and video files using AssemblyAI's Universal models. It automatically detects the language and displays the appropriate media player preview based on your upload.
 
 ## Features
